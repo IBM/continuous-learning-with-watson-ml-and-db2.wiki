@@ -4,7 +4,7 @@ Continuous Learning with WML and IBM DB2 Warehouse on Cloud
 
 # Short Description
 
-Use IBM Watson Machine Learning and Watson Studio, which allows data scientists and analysts to quickly build and prototype models, to monitor deployments, and to learn over time as more data become available.
+Use IBM Watson Machine Learning and Watson Studio, which allows data scientists and analysts to quickly build and prototype models, to monitor deployments, and to learn over time as more data becomes available.
 
 # Offering Type
 
@@ -12,7 +12,7 @@ AI
 
 # Introduction
 
-Build a microservice that will monitor messages and images. This monitoring can be used into a chat room like Slack, or a website that allows reviews. It will be able to remove for example explicit images or sentences
+Use IBM Watson Machine Learning, Apache Spark and Watson Studio to quickly build and prototype models, to monitor deployments, and to learn over time as more data becomes available. Performance Monitoring and Continuous Learning enables machine learning models to re-train on new data supplied by the user or other data sources. Then, all of your applications and analysis tools which depend on the model are automatically updated as Watson Studio handles selecting and deploying the best model.
 
 # Author
 
