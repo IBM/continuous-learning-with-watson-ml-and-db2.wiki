@@ -43,8 +43,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Flow
 
-![Architecture diagram](https://raw.githubusercontent.com/IBM/continuous-learning-with-watson-ml-and-db2
-/master/doc/source/images/architecture.png)
+![Architecture diagram](https://raw.githubusercontent.com/IBM/continuous-learning-with-watson-ml-and-db2/master/doc/source/images/architecture.png)
 
 1. Input Source Data is loaded into the IBM DB2 warehouse on the cloud.
 2. The source data is then added as data asset into Watson Studio.
