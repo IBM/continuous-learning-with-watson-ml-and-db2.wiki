@@ -1,6 +1,6 @@
 # Short Name
 
-Continuous learning with WML and DB2
+Continuous Learning with WML and IBM DB2 Warehouse on Cloud
 
 # Short Description
 
