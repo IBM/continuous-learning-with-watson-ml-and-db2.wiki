@@ -70,7 +70,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Blog
 
-https://medium.com/ibm-data-science-experience/continuous-learning-on-watson-data-platform-cc39f3fd5042
+Drafting blog post here: https://ibm.ent.box.com/notes/334872469594
 
 # Links
 
